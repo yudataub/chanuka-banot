@@ -1,0 +1,29 @@
+{
+ "slug": "chanuka-banot",
+ "url": "https://www.kol-toda.co.il/chanuka-banot/",
+ "repo": "yudataub/chanuka-banot",
+ "title": "חנוכה",
+ "counts": {},
+ "pages": [
+  {
+   "path": "deck-banim.html",
+   "title": "חנוכה – דף מוגן",
+   "description": "דף מוגן בקוד גישה.",
+   "noindex": true
+  },
+  {
+   "path": "deck-banot.html",
+   "title": "חנוכה – דף מוגן",
+   "description": "דף מוגן בקוד גישה.",
+   "noindex": true
+  },
+  {
+   "path": "index.html",
+   "title": "חנוכה – דף מוגן",
+   "description": "דף מוגן בקוד גישה.",
+   "noindex": true
+  }
+ ],
+ "n_pages": 3,
+ "lastmod": "2026-12-03"
+}
